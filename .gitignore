@@ -1,0 +1,6 @@
+.build/
+.DS_Store
+交付/
+xcuserdata/
+DerivedData/
+*.xcuserstate

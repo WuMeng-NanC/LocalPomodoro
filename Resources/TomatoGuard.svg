@@ -1,0 +1,80 @@
+<svg width="1040" height="240" viewBox="0 148 520 120" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+        <linearGradient id="tg-red" x2=".3" y2="1">
+          <stop stop-color="#ff9854"/><stop offset=".5" stop-color="#ff6041"/><stop offset="1" stop-color="#db3845"/>
+        </linearGradient>
+        <linearGradient id="tg-face" x2="0" y2="1">
+          <stop stop-color="#8ac3cc"/><stop offset=".6" stop-color="#b1e0d9"/><stop offset="1" stop-color="#9bd6ca"/>
+        </linearGradient>
+        <g id="tg-shine">
+          <path d="M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8" fill="#ffe364" stroke="#c57a32" stroke-width="1"/>
+        </g>
+        <g id="tg-harvest" stroke="#6d342c" stroke-width="2.5" stroke-linejoin="round">
+          <path d="M0-24C-14-32-25-21-21-9Q-17 2 0-1C12 2 22-5 21-17Q18-31 0-24" fill="url(#tg-red)"/>
+          <path d="M-1-25Q-8-33-15-29L-9-25L-14-21Q-8-19-2-23L2-18L5-23Q10-20 14-23L8-26L14-30Q6-33 2-27L2-34L-2-35Z" fill="#7fbd49" stroke="#385831" stroke-width="2.1"/>
+          <path d="M-15-15Q-15-11-12-10" stroke="#ffccb0" stroke-linecap="round" stroke-width="3" fill="none"/>
+          <path d="M-4-12L0-8L8-16" fill="none" stroke="#fff9e5" stroke-linecap="round" stroke-width="3.1"/>
+        </g>
+        <g id="tg-jumper" stroke="#32304c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-10-12Q-22-9-17-3Q-15 0-6-2L-3-9M6-9Q-2-2 5-1Q20 1 15-9L10-14" fill="#473c58"/>
+          <path d="M-11-32L-17-10Q-9-5 0-9L4-12L6-8Q11-7 18-11L12-34Z" fill="currentColor"/>
+          <path d="M-5-32L4-10M-14-14L-2-12M9-13L15-15" stroke="#f4c378" stroke-width="2" fill="none"/>
+          <path d="M-17-29L-29-31Q-36-30-34-25Q-32-21-26-22L-16-22" fill="#9fdacb"/>
+          <path d="M-8-31L-25-32L-24-22L-9-21" fill="currentColor"/>
+          <path d="M-6-21Q-13-25-17-22Q-21-17-16-15L-4-15" fill="#b2e4d1"/>
+          <path d="M10-31Q4-24-9-25L-8-13Q12-11 15-22" fill="currentColor"/>
+          <path d="M-7-24L-6-15" stroke="#f4c378" stroke-width="2.5"/>
+          <path d="M-20-48Q-24-31-16-27C-7-21 16-23 20-35L18-51Z" fill="url(#tg-face)"/>
+          <path d="M16-38Q25-46 24-37Q24-31 17-32" fill="#91c8ca"/>
+          <path d="M-14-31h3M6-31h4" stroke="#e99eb2" stroke-width="3"/>
+          <path d="M-8-31Q-4-29 0-31L-1-26L-4-29L-7-26Z" fill="#fffceb" stroke-width="1.6"/>
+          <path d="M13-40v6m-2-5 4-1m-4 4 4-1" stroke="#508b91" stroke-width="1.5"/>
+          <path d="M-20-48C-20-69 15-71 21-50Z" fill="currentColor"/>
+          <path d="M-12-56Q-9-60-4-60" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" fill="none"/>
+          <circle cx="-1" cy="-65" r="4.3" fill="#f69363"/>
+          <path d="M-23-50Q-5-55 22-52L24-46Q9-48-23-44Z" fill="#403659"/>
+          <path d="M-4-52L4-53L10-38L1-37Z" fill="#ffda77" stroke="#563d39" stroke-width="1.8"/>
+          <path d="M0-49L4-47L2-44L6-41" stroke="#bd5b40" stroke-width="1.6" fill="none"/>
+        </g>
+        <g id="tg-hero" stroke="#592e31" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M-20-25Q-36-25-47-9Q-36-11-33-6Q-28-14-17-13" fill="#468c5c" stroke="#28583d"/>
+          <path d="M-12-13Q-21-11-24-5Q-24 1-12-1L-4-8M6-11L11-2Q30 1 24-6L14-14" fill="#824633"/>
+          <path d="M0-65C-23-73-39-53-33-31Q-28-6-1-8C25-6 36-20 34-42Q31-70 0-65Z" fill="url(#tg-red)"/>
+          <path d="M-20-59Q-27-55-27-49M-28-43L-28-42" stroke="#ffd3ad" stroke-width="4.5" fill="none"/>
+          <path d="M-26-25Q-11-12 20-17Q15-8-2-7Q-21-7-26-25" stroke="#28583d" fill="#59a467"/>
+          <path d="M-5-65Q-23-80-32-68Q-22-69-18-63Q-28-62-30-53Q-20-53-12-59Q-9-53-1-53Q4-57 5-62Q12-56 23-60L16-67Q26-70 26-75Q15-78 3-68L6-80L-2-82Z" fill="#65b947" stroke="#2d5837"/>
+          <path d="M-24-68Q-18-69-13-65M11-69L18-72" stroke="#b9e664" stroke-width="2.5" fill="none"/>
+          <path d="M0-79Q-14-98-27-88Q-19-74 0-79Z" fill="#86c646" stroke="#2d5837"/>
+          <path d="M-12-33h4M26-34h2" stroke="#ffae86" stroke-width="4.5"/>
+          <g id="tg-sling">
+            <path d="M39-21L43-39Q51-42 55-56L48-58Q45-48 39-47L33-59L27-56Q30-42 36-39L31-22Z" fill="#c58041"/>
+            <path d="M32-28Q21-27 26-19Q33-13 39-20Q42-27 32-28Z" fill="#ff9958"/>
+          </g>
+          <path id="tg-glove" d="M-21-32Q-32-40-36-31C-39-24-31-16-20-22Q-14-26-21-32Z" fill="#ff9660"/>
+        </g>
+</defs>
+<g transform="translate(52 244)" stroke-linecap="round" stroke-width="3"><use xlink:href="#tg-hero"/>
+          <g id="tg-aim" stroke="#4b2830">
+            <path d="M-7-46L1-43M25-47L20-44" fill="none"/>
+            <path d="M-1-41v5M21-41v5" stroke-width="5"/>
+            <path d="M6-30Q11-34 15-31" fill="none" stroke-width="2.5"/>
+          </g>
+</g>
+<g transform="translate(164 244)" stroke="#592e31" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"><use xlink:href="#tg-hero"/>
+          <g id="tg-happy" fill="none">
+            <path d="M-6-37Q-1-46 4-37M15-37Q20-46 25-37"/>
+            <path d="M4-32Q10-21 16-32Z" fill="#feada3"/>
+          </g>
+</g>
+<g transform="translate(264 220)" color="#7367ad"><use xlink:href="#tg-jumper"/><path d="M-14-38v3M-3-39v3" fill="none" stroke="#302f49" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(328 220)" color="#526ea1"><use xlink:href="#tg-jumper"/><path d="M-17-37q3 3 6-1M-6-38q3 3 6-1" fill="none" stroke="#302f49" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(392 220)" color="#9166a2"><use xlink:href="#tg-jumper"/><path d="M-16-39l4 3-4 2M-1-40l-4 4 4 1" fill="none" stroke="#302f49" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(456 220)" color="#506099"><use xlink:href="#tg-jumper"/><path d="M-16-36v-2M-6-37v-2M-18-41l5 1M-7-41l5-2" fill="none" stroke="#302f49" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use xlink:href="#tg-harvest" x="250" y="264"/>
+<use xlink:href="#tg-shine" x="322" y="246"/>
+<g id="tg-cherry" transform="translate(295 246)" stroke-linejoin="round" stroke-width="2">
+  <path d="M0-7C-13-12-17 7-5 9Q0 11 6 9C16 7 13-12 0-7Z" fill="url(#tg-red)" stroke="#80332b"/>
+  <path d="M0-7L-8-10L-5-6L-9-4L-2-5L1-3L2-6L9-5L6-10L2-9L2-13L-1-13Z" fill="#90ce50" stroke="#315831" stroke-width="1.5"/>
+  <path d="M-7 0l1-1" stroke="#ffeaca" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>
